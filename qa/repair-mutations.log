@@ -1,0 +1,1 @@
+[('control', 'clean'), ('include unverified', 'killed'), ('mix products', 'killed'), ('ignore conflicts', 'killed'), ('invert ranking', 'killed'), ('ignore numeric condition', 'killed'), ('ignore stale input', 'killed'), ('accept mismatched code', 'killed'), ('change semantic weight', 'killed')]

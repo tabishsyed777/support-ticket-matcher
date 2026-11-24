@@ -1,0 +1,173 @@
+[
+  {
+    "id": "T001",
+    "product": "PrintDesk",
+    "code": "PR-104",
+    "symptom": "Printer offline",
+    "resolution": "Select the active printer connection and resume the device.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T002",
+    "product": "PrintDesk",
+    "code": "PR-108",
+    "symptom": "Print queue stuck",
+    "resolution": "Pause the queue, cancel the stalled job and resume the queue.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T003",
+    "product": "PrintDesk",
+    "code": "PR-112",
+    "symptom": "Paper feed failure",
+    "resolution": "Reseat the paper tray and align the feed guides.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T004",
+    "product": "PrintDesk",
+    "code": "PR-116",
+    "symptom": "Faded ink output",
+    "resolution": "Run the cartridge alignment utility and print a test page.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T005",
+    "product": "DriveBox",
+    "code": "DB-201",
+    "symptom": "Sync conflict",
+    "resolution": "Keep both copies, reconcile the changes and restart synchronization.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T006",
+    "product": "DriveBox",
+    "code": "DB-204",
+    "symptom": "Upload quota exceeded",
+    "resolution": "Remove obsolete uploads or request a higher storage quota.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T007",
+    "product": "DriveBox",
+    "code": "DB-211",
+    "symptom": "Login clock drift",
+    "resolution": "Enable automatic device time and sign in again.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T008",
+    "product": "DriveBox",
+    "code": "DB-214",
+    "symptom": "Expired invitation link",
+    "resolution": "Request a fresh invitation from the workspace owner.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T009",
+    "product": "MeetRoom",
+    "code": "MR-301",
+    "symptom": "Audio muted",
+    "resolution": "Unmute the selected microphone in meeting settings.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T010",
+    "product": "MeetRoom",
+    "code": "MR-303",
+    "symptom": "Audio echo",
+    "resolution": "Select one active audio device and disable the other microphone.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T011",
+    "product": "MeetRoom",
+    "code": "MR-306",
+    "symptom": "Video black",
+    "resolution": "Select the correct camera input and reopen the preview.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T012",
+    "product": "DeskBI",
+    "code": "BI-401",
+    "symptom": "Export encoding garbled",
+    "resolution": "Export again with UTF-8 encoding selected.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T013",
+    "product": "DeskBI",
+    "code": "BI-403",
+    "symptom": "Export delimiter incorrect",
+    "resolution": "Choose the CSV separator used by the importing application.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T014",
+    "product": "DeskBI",
+    "code": "BI-405",
+    "symptom": "Report timeout",
+    "resolution": "Narrow the report date range and retry the query.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T015",
+    "product": "DeskBI",
+    "code": "BI-409",
+    "symptom": "Refresh stale report",
+    "resolution": "Run a full dataset refresh and inspect the refresh timestamp.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T016",
+    "product": "Pulse",
+    "code": "PU-501",
+    "symptom": "Mobile notifications missing",
+    "resolution": "Enable push permission for the app and reopen the notification settings.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "T017",
+    "product": "Pulse",
+    "code": "PU-504",
+    "symptom": "Duplicate mobile notifications",
+    "resolution": "Remove the duplicate device subscription and register the handset once.",
+    "status": "resolved",
+    "verified": true
+  },
+  {
+    "id": "OPEN",
+    "product": "PrintDesk",
+    "code": "PR-998",
+    "symptom": "Printer offline",
+    "resolution": "Select the active printer connection and resume the device.",
+    "status": "open",
+    "verified": false
+  },
+  {
+    "id": "UNVERIFIED",
+    "product": "DriveBox",
+    "code": "DB-299",
+    "symptom": "Sync conflict",
+    "resolution": "Keep both copies, reconcile the changes and restart synchronization.",
+    "status": "resolved",
+    "verified": false
+  }
+]

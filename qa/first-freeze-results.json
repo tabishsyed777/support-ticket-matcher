@@ -1,0 +1,113 @@
+{
+  "gold": {
+    "metrics": {
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.3333333333333333,
+      "mrr": 0.9833333333333333,
+      "ndcg_at_3": 0.9875,
+      "context_relevance": 0.7708333333333334,
+      "answer_relevance": 0.95,
+      "answer_correctness": 0.96,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "hallucination_rate": 0,
+      "refusal_correctness": 1,
+      "wrong_product": 0
+    },
+    "cli_ms": {
+      "p50": 43.131208000204424,
+      "p95": 55.92095900010463
+    },
+    "passed": 48,
+    "cases": 50,
+    "negative_pass": 10,
+    "negative_count": 10
+  },
+  "challenge": {
+    "metrics": {
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_3": 1.0,
+      "context_relevance": 0.7222222222222222,
+      "answer_relevance": 0.8888888888888888,
+      "answer_correctness": 0.7916666666666666,
+      "faithfulness": 1,
+      "citation_accuracy": 0.8421052631578947,
+      "hallucination_rate": 0,
+      "refusal_correctness": 0.5,
+      "wrong_product": 0
+    },
+    "cli_ms": {
+      "p50": 41.02268149995325,
+      "p95": 43.81728299995302
+    },
+    "passed": 19,
+    "cases": 24,
+    "negative_pass": 3,
+    "negative_count": 6
+  },
+  "stage_ms": {
+    "read": {
+      "p50": 0.1418139995621459,
+      "p95": 0.26108400015800726
+    },
+    "rank": {
+      "p50": 0.09621499975764891,
+      "p95": 0.13559500030169147
+    },
+    "answer_total": {
+      "p50": 0.27304200011712965,
+      "p95": 0.41412500013393583
+    }
+  },
+  "scale": {
+    "metrics": {
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.3333333333333333,
+      "mrr": 0.9833333333333333,
+      "ndcg_at_3": 0.9875,
+      "context_relevance": 0.7708333333333334,
+      "answer_relevance": 0.95,
+      "answer_correctness": 0.96,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "hallucination_rate": 0,
+      "refusal_correctness": 1,
+      "wrong_product": 0
+    },
+    "cli_ms": {
+      "p50": 55.292771999802426,
+      "p95": 66.63475599998492
+    },
+    "passed": 48,
+    "cases": 50,
+    "negative_pass": 10,
+    "negative_count": 10,
+    "indexed": 2017
+  },
+  "load": {
+    "users": 50,
+    "passed": 50,
+    "ms": {
+      "p50": 1018.4213079999154,
+      "p95": 1114.1245640001216
+    },
+    "cpu_seconds": 2.152026841,
+    "peak_process_rss_linux_kib": 69868
+  },
+  "failures": [
+    [
+      "challenge",
+      "answer_correctness"
+    ],
+    [
+      "challenge",
+      "citation_accuracy"
+    ],
+    [
+      "challenge",
+      "refusal_correctness"
+    ]
+  ]
+}

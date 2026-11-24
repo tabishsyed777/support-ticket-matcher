@@ -1,0 +1,71 @@
+[
+  {
+    "name": "control",
+    "status": "clean",
+    "evidence": []
+  },
+  {
+    "name": "include unverified",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_evidence (test_matcher.Pipeline.test_evidence)"
+    ]
+  },
+  {
+    "name": "mix products",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_evidence (test_matcher.Pipeline.test_evidence)"
+    ]
+  },
+  {
+    "name": "ignore conflicts",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_conflicts (test_matcher.Pipeline.test_conflicts)"
+    ]
+  },
+  {
+    "name": "invert ranking",
+    "status": "killed",
+    "evidence": [
+      "ERROR: test_semantic_variants (test_matcher.Pipeline.test_semantic_variants)",
+      "FAIL: test_ranking_direction (test_matcher.Pipeline.test_ranking_direction)"
+    ]
+  },
+  {
+    "name": "ignore numeric condition",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_numeric_qualifier (test_matcher.Pipeline.test_numeric_qualifier)"
+    ]
+  },
+  {
+    "name": "ignore stale input",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_stale_update_delete (test_matcher.Pipeline.test_stale_update_delete)"
+    ]
+  },
+  {
+    "name": "accept mismatched code",
+    "status": "killed",
+    "evidence": [
+      "ERROR: test_parallel (test_matcher.Pipeline.test_parallel)",
+      "FAIL: test_active_lock_recovery (test_matcher.Pipeline.test_active_lock_recovery)",
+      "FAIL: test_conflicts (test_matcher.Pipeline.test_conflicts)",
+      "FAIL: test_during_build_change (test_matcher.Pipeline.test_during_build_change)",
+      "FAIL: test_evidence (test_matcher.Pipeline.test_evidence)",
+      "FAIL: test_max_cli_unicode (test_matcher.Pipeline.test_max_cli_unicode)",
+      "FAIL: test_stale_update_delete (test_matcher.Pipeline.test_stale_update_delete)",
+      "FAIL: test_store (test_matcher.Pipeline.test_store)"
+    ]
+  },
+  {
+    "name": "change semantic weight",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_scoring (test_matcher.Pipeline.test_scoring)"
+    ]
+  }
+]

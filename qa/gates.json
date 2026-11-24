@@ -1,0 +1,1 @@
+{"recall_at_3":0.85,"answer_correctness":0.85,"faithfulness":0.95,"citation_accuracy":0.95,"refusal_correctness":0.95,"max_wrong_product":0,"max_p95_cli_ms":1500,"max_scale_accuracy_drop":0.05}

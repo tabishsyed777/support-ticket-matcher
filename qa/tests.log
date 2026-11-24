@@ -1,0 +1,32 @@
+test_active_lock_recovery (test_matcher.Pipeline.test_active_lock_recovery) ... ok
+test_cli (test_matcher.Pipeline.test_cli) ... ok
+test_conflicts (test_matcher.Pipeline.test_conflicts) ... ok
+test_during_build_change (test_matcher.Pipeline.test_during_build_change) ... ok
+test_encoding_and_mixed (test_matcher.Pipeline.test_encoding_and_mixed) ... ok
+test_evidence (test_matcher.Pipeline.test_evidence) ... ok
+test_files (test_matcher.Pipeline.test_files) ... ok
+test_index_corruption (test_matcher.Pipeline.test_index_corruption) ... ok
+test_information_requests (test_matcher.Pipeline.test_information_requests) ... ok
+test_inputs (test_matcher.Pipeline.test_inputs) ... ok
+test_max_cli_unicode (test_matcher.Pipeline.test_max_cli_unicode) ... ok
+test_multiple_sessions (test_matcher.Pipeline.test_multiple_sessions) ... ok
+test_numeric_qualifier (test_matcher.Pipeline.test_numeric_qualifier) ... ok
+test_order (test_matcher.Pipeline.test_order) ... ok
+test_parallel (test_matcher.Pipeline.test_parallel) ... ok
+test_private (test_matcher.Pipeline.test_private) ... ok
+test_ranking_direction (test_matcher.Pipeline.test_ranking_direction) ... ok
+test_rollback (test_matcher.Pipeline.test_rollback) ... ok
+test_schema (test_matcher.Pipeline.test_schema) ... ok
+test_scoring (test_matcher.Pipeline.test_scoring) ... ok
+test_semantic_variants (test_matcher.Pipeline.test_semantic_variants) ... ok
+test_stale_update_delete (test_matcher.Pipeline.test_stale_update_delete) ... ok
+test_store (test_matcher.Pipeline.test_store) ... ok
+test_structure (test_matcher.Pipeline.test_structure) ... ok
+test_clean_idempotent (test_matcher.TextTests.test_clean_idempotent) ... ok
+test_code_token (test_matcher.TextTests.test_code_token) ... ok
+test_concepts (test_matcher.TextTests.test_concepts) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.381s
+
+OK

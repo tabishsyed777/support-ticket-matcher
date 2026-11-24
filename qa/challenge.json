@@ -1,0 +1,182 @@
+[
+  {
+    "query": "The printer isn't online anymore; it says disconnected.",
+    "product": "PrintDesk",
+    "ids": [
+      "T001"
+    ],
+    "answer": "Select the active printer connection and resume the device."
+  },
+  {
+    "query": "Printing backlog frozen after reboot.",
+    "product": "PrintDesk",
+    "ids": [
+      "T002"
+    ],
+    "answer": "Pause the queue, cancel the stalled job and resume the queue."
+  },
+  {
+    "query": "The rollers won't pick up sheets anymore.",
+    "product": "PrintDesk",
+    "ids": [
+      "T003"
+    ],
+    "answer": "Reseat the paper tray and align the feed guides."
+  },
+  {
+    "query": "My pages look faint after I changed toner.",
+    "product": "PrintDesk",
+    "ids": [
+      "T004"
+    ],
+    "answer": "Run the cartridge alignment utility and print a test page."
+  },
+  {
+    "query": "After synchronizing I have two copies of everything.",
+    "product": "DriveBox",
+    "ids": [
+      "T005"
+    ],
+    "answer": "Keep both copies, reconcile the changes and restart synchronization."
+  },
+  {
+    "query": "When uploading it complains that there's no room.",
+    "product": "DriveBox",
+    "ids": [
+      "T006"
+    ],
+    "answer": "Remove obsolete uploads or request a higher storage quota."
+  },
+  {
+    "query": "Cannot sign in because of time drift.",
+    "product": "DriveBox",
+    "ids": [
+      "T007"
+    ],
+    "answer": "Enable automatic device time and sign in again."
+  },
+  {
+    "query": "Our invitation is out of date.",
+    "product": "DriveBox",
+    "ids": [
+      "T008"
+    ],
+    "answer": "Request a fresh invitation from the workspace owner."
+  },
+  {
+    "query": "Mic silent on every call.",
+    "product": "MeetRoom",
+    "ids": [
+      "T009"
+    ],
+    "answer": "Unmute the selected microphone in meeting settings."
+  },
+  {
+    "query": "Sound feedback on calls.",
+    "product": "MeetRoom",
+    "ids": [
+      "T010"
+    ],
+    "answer": "Select one active audio device and disable the other microphone."
+  },
+  {
+    "query": "The webcam preview is completely black.",
+    "product": "MeetRoom",
+    "ids": [
+      "T011"
+    ],
+    "answer": "Select the correct camera input and reopen the preview."
+  },
+  {
+    "query": "Accents are garbled when I download the file.",
+    "product": "DeskBI",
+    "ids": [
+      "T012"
+    ],
+    "answer": "Export again with UTF-8 encoding selected."
+  },
+  {
+    "query": "Every field is in one column after export.",
+    "product": "DeskBI",
+    "ids": [
+      "T013"
+    ],
+    "answer": "Choose the CSV separator used by the importing application."
+  },
+  {
+    "query": "The dashboard takes too long.",
+    "product": "DeskBI",
+    "ids": [
+      "T014"
+    ],
+    "answer": "Narrow the report date range and retry the query."
+  },
+  {
+    "query": "Refreshing leaves old data on my dashboard.",
+    "product": "DeskBI",
+    "ids": [
+      "T015"
+    ],
+    "answer": "Run a full dataset refresh and inspect the refresh timestamp."
+  },
+  {
+    "query": "Push alerts never arrive on my handset.",
+    "product": "Pulse",
+    "ids": [
+      "T016"
+    ],
+    "answer": "Enable push permission for the app and reopen the notification settings."
+  },
+  {
+    "query": "Why does my phone buzz twice for alerts?",
+    "product": "Pulse",
+    "ids": [
+      "T017"
+    ],
+    "answer": "Remove the duplicate device subscription and register the handset once."
+  },
+  {
+    "query": "Where can I order parts for an offline printer?",
+    "product": "PrintDesk",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "Which storage plan can I buy for upload quota?",
+    "product": "DriveBox",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "Does microphone echo affect the recording format?",
+    "product": "MeetRoom",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "PU-999 reports stale preferences.",
+    "product": "Pulse",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "BI-401 on a new tenant",
+    "product": "DriveBox",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "The paper pickup fails only at 9 degrees.",
+    "product": "PrintDesk",
+    "ids": [],
+    "answer": "I don't know."
+  },
+  {
+    "query": "pr-104 after reboot; where is the verified fix?",
+    "product": "PrintDesk",
+    "ids": [
+      "T001"
+    ],
+    "answer": "Select the active printer connection and resume the device."
+  }
+]

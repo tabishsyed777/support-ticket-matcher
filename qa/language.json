@@ -1,0 +1,74 @@
+[
+  {
+    "category": "typo",
+    "query": "prnter disconnected",
+    "product": "PrintDesk",
+    "expected": "T001",
+    "actual": {
+      "ticket": "T001",
+      "product": "PrintDesk",
+      "quote": "Select the active printer connection and resume the device."
+    },
+    "passed": true
+  },
+  {
+    "category": "typo",
+    "query": "mic echho",
+    "product": "MeetRoom",
+    "expected": "T010",
+    "actual": {
+      "ticket": "T010",
+      "product": "MeetRoom",
+      "quote": "Select one active audio device and disable the other microphone."
+    },
+    "passed": true
+  },
+  {
+    "category": "slang",
+    "query": "my mic went silent lol",
+    "product": "MeetRoom",
+    "expected": "T009",
+    "actual": {
+      "ticket": "T009",
+      "product": "MeetRoom",
+      "quote": "Unmute the selected microphone in meeting settings."
+    },
+    "passed": true
+  },
+  {
+    "category": "slang",
+    "query": "printer went offline rn",
+    "product": "PrintDesk",
+    "expected": "T001",
+    "actual": {
+      "ticket": "T001",
+      "product": "PrintDesk",
+      "quote": "Select the active printer connection and resume the device."
+    },
+    "passed": true
+  },
+  {
+    "category": "mixed",
+    "query": "mera printer offline hai",
+    "product": "PrintDesk",
+    "expected": "T001",
+    "actual": {
+      "ticket": "T001",
+      "product": "PrintDesk",
+      "quote": "Select the active printer connection and resume the device."
+    },
+    "passed": true
+  },
+  {
+    "category": "mixed",
+    "query": "फोन alerts नहीं आते",
+    "product": "Pulse",
+    "expected": "T016",
+    "actual": {
+      "ticket": "T016",
+      "product": "Pulse",
+      "quote": "Enable push permission for the app and reopen the notification settings."
+    },
+    "passed": true
+  }
+]
