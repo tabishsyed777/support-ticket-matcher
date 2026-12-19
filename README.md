@@ -46,3 +46,18 @@ Tests use unittest and can also be collected by pytest. The evaluator checks the
 ## Shared Hindi–English glossary
 
 Both Support Ticket Matcher and Research Claim Finder use the same small, inspectable [phrase glossary](data/glossary.json) and [translation module](rag_language.py). The CLI ships with a local copy so each project runs offline. The glossary preserves unfamiliar terms and translates explicit negation. It covers selected phrases and does not provide general Hindi translation.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["support-ticket-matcher"]
+    root --> n0["qa/ (24 files): Project file"]
+    root --> n1["data/ (2 files): Datasets"]
+    root --> n2["tests/ (2 files): Automated tests"]
+    root --> n3["coverage_run.py: Python source module"]
+    root --> n4["evaluate.py: Python source module"]
+    root --> n5["HUMAN-REVIEW.md: Documentation"]
+```
